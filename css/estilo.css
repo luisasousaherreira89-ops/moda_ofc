@@ -1,0 +1,309 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #759bee;
+    color: #fff;
+}
+
+/* ------- Header ------- */
+header {
+    width: 100%;
+    padding: 25px 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: absolute;
+    top: 0;
+}
+
+header h2 {
+    font-size: 26px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    color:#002fff;
+    margin-left: 3%;
+}
+
+nav a {
+    margin-left: 25px;
+    color: rgb(184, 32, 32);
+    text-decoration: none;
+    font-size: 16px;
+    transition: 0.3s;
+}
+nav a:hover {
+    color: #67087a;
+}
+
+/* ------- Hero ------- */
+.hero {
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    padding-left: 60px;
+}
+
+/* --- Texto com degradê animado --- */
+.titulo-animado {
+    font-size: 5rem;
+    font-weight: 900;
+    line-height: 1.1;
+    background: linear-gradient(45deg, #640327,#d40dca, #8b0dd4, #051146);
+    background-size: 400% 400%;
+    -webkit-background-clip: text;
+    color: transparent;
+    animation: gradientMove 6s ease infinite;
+    position: relative;
+    top: -98px;  
+    left:-8%;
+}
+
+@keyframes gradientMove {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+.hero p {
+    max-width: 450px;
+    margin-top: 20px;
+    font-size: 1.2rem;
+    color: #ccc;
+}
+
+
+
+.btn:hover {
+    background: #c4045d;
+}
+
+/* ------- Responsivo ------- */
+@media (max-width: 768px) {
+    .titulo-animado {
+        font-size: 3rem;
+    }
+    header {
+        padding: 20px;
+    }
+    .hero {
+        padding: 20px;
+    }
+}
+
+.simbolo2{
+   margin-left: 85%;
+   width: 5%;
+   margin-top: 8%;
+   border: none;
+}
+
+
+
+.sub{
+    position: relative;
+    top: -96px;  
+
+}
+
+main{
+    display: flex;
+}
+
+.frame{
+    width: 70%;
+    height: auto;
+    margin-top: 15%;
+}
+
+.corteiz{
+    margin-left:58%;
+    border-radius:8%;
+    margin-top: 5%;
+}
+h1{
+    margin-top: 10%;
+    margin-left: 8%;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+.moldura{
+    margin-top: -40%;
+    margin-left: 7%;
+    width: 23%;
+}
+
+.p1{
+
+    position:absolute;
+    top:158%;
+    left:10%;
+}
+
+
+.frame3{
+
+ position:absolute;
+ top:194%;
+ left:58%;
+ height: 48%;
+ width: 25%;
+ border-radius:6%;
+}
+
+.moldura2{
+    width: 28%;
+
+}
+
+#oi {
+    display: block;
+    flex-direction: column;
+}
+
+.p2{
+    position: absolute;
+    top:210%;
+    left:6%;
+}
+
+h2{
+    font-size: 2rem;
+    font-weight: 900;
+    color:rgb(0, 255, 170);
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    margin-top: 7%;
+    margin-left: 8%;
+}
+
+.frame5{
+    margin-left: 59%;
+    margin-top: 9%;
+}
+
+.p4{
+    margin-top: -20%;
+    font-family: cursive;
+    font-size: 148%;
+    color: #000;
+    margin-left:  6%;
+}
+
+.p5{
+    margin-top:7%;
+    font-family: cursive;
+    font-size: 148%;
+    color: #000;
+    margin-left:6%;
+}
+
+.btn2{
+    display: inline-block;
+    margin-top: 10%;
+    padding: 14px 32px;
+    background: #088318;
+    color: #000;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-left: 14%;
+    position: relative;
+    top: 102px; 
+}
+
+.jaqueta{
+    margin-left: 55%;
+    margin-top: -20%;
+}
+
+.p6{
+    margin-left:57%;
+    margin-top:-6%;
+    color: #051146;
+    font-family: cursive;
+    font-size: 22px;
+}
+
+.p7{
+    margin-left: 6%;
+    margin-top: -20%;
+    color: crimson;
+}
+
+.h23{
+
+    font-size: 2rem;
+    font-weight: 1200;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    margin-top:290px;
+   
+
+
+}
+
+
+.container {
+    background-color: rgb(10, 151, 216);
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 600px;
+    margin-left: 35%;
+    
+  }
+  
+  h10 {
+    
+    text-align: center;
+    font-size: 24px;
+    margin-bottom: 20px;
+  }
+  
+  form{
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .campo {
+    margin-bottom: 15px;
+  }
+  
+  .campo label {
+    font-size: 14px;
+    color: rgb(10, 2, 2);
+  }
+  
+  .campo input,
+  .campo textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid rgb(221, 117, 198);
+    border-radius: 4px;
+    font-size: 14px;
+  }
+  
+  .campo textarea {
+    height: 150px;
+    resize: vertical;
+  }
+  
+ 
+  
+  button:hover {
+    background-color: #0056b3;
+  }
+  
+ .hr1{
+    margin-top: 272px;
+ } 
+
+
+ 
